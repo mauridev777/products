@@ -1,0 +1,2177 @@
+[
+  {
+    "id": 200,
+    "type": "variable",
+    "nombre": "Ratón Gaming Logitech Pro",
+    "descripcion": "Ratón óptico para gaming con sensor de 6400 DPI, 6 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 47,
+    "stock": 11,
+    "sku": "PER-LOG-0201",
+    "categoria": "Periféricos",
+    "tags": [
+      "logitech",
+      "pro",
+      "periféricos"
+    ],
+    "precio_desde": 47,
+    "precio_hasta": 62,
+    "variations": [
+      {
+        "id": 2011,
+        "sku": "VAR-201-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 47,
+        "stock": 5,
+        "disponible": true
+      },
+      {
+        "id": 2012,
+        "sku": "VAR-201-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 57,
+        "stock": 3,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Corsair Pro",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 73,
+    "stock": 17,
+    "sku": "PER-COR-0202",
+    "categoria": "Periféricos",
+    "tags": [
+      "corsair",
+      "pro",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 202,
+    "type": "simple",
+    "nombre": "Monitor 32\" Razer",
+    "descripcion": "Monitor 4K UHD con tasa de refresco de 165Hz, tiempo de respuesta de 1ms, panel TN, tecnología FreeSync Premium y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 187,
+    "stock": 5,
+    "sku": "MON-RAZ-0203",
+    "categoria": "Monitores",
+    "tags": [
+      "razer",
+      "pro",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 203,
+    "type": "simple",
+    "nombre": "Auriculares HyperX Pro",
+    "descripcion": "Auriculares con cable con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 20h de autonomía.",
+    "precio": 84,
+    "stock": 8,
+    "sku": "AUD-HYP-0204",
+    "categoria": "Audio",
+    "tags": [
+      "hyperx",
+      "pro",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 204,
+    "type": "variable",
+    "nombre": "SSD SteelSeries 27GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 3.0 con velocidades de lectura hasta 3500MB/s y escritura hasta 3000MB/s. Factor de forma 2.5\". MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 96,
+    "stock": 9,
+    "sku": "ALM-STE-0205",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "steelseries",
+      "pro",
+      "almacenamiento"
+    ],
+    "precio_desde": 96,
+    "precio_hasta": 111,
+    "variations": [
+      {
+        "id": 2051,
+        "sku": "VAR-205-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 96,
+        "stock": 4,
+        "disponible": true
+      },
+      {
+        "id": 2052,
+        "sku": "VAR-205-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 106,
+        "stock": 3,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "type": "simple",
+    "nombre": "Ratón Gaming Kingston Elite",
+    "descripcion": "Ratón óptico para gaming con sensor de 12000 DPI, 7 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 89,
+    "stock": 23,
+    "sku": "PER-KIN-0206",
+    "categoria": "Periféricos",
+    "tags": [
+      "kingston",
+      "elite",
+      "periféricos"
+    ],
+    "precio_oferta": 75.65
+  },
+  {
+    "id": 206,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Samsung Elite",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 126,
+    "stock": 7,
+    "sku": "PER-SAM-0207",
+    "categoria": "Periféricos",
+    "tags": [
+      "samsung",
+      "elite",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 207,
+    "type": "simple",
+    "nombre": "Monitor 27\" LG",
+    "descripcion": "Monitor QHD 1440p con tasa de refresco de 240Hz, tiempo de respuesta de 1ms, panel OLED, tecnología G-Sync Compatible y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 157,
+    "stock": 19,
+    "sku": "MON-LG-0208",
+    "categoria": "Monitores",
+    "tags": [
+      "lg",
+      "elite",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 208,
+    "type": "variable",
+    "nombre": "Auriculares AOC Elite",
+    "descripcion": "Auriculares inalámbrico con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 50h de autonomía.",
+    "precio": 61,
+    "stock": 28,
+    "sku": "AUD-AOC-0209",
+    "categoria": "Audio",
+    "tags": [
+      "aoc",
+      "elite",
+      "audio"
+    ],
+    "precio_desde": 61,
+    "precio_hasta": 76,
+    "variations": [
+      {
+        "id": 2091,
+        "sku": "VAR-209-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 61,
+        "stock": 14,
+        "disponible": true
+      },
+      {
+        "id": 2092,
+        "sku": "VAR-209-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 71,
+        "stock": 9,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "type": "simple",
+    "nombre": "SSD Xiaomi 24GB",
+    "descripcion": "Unidad de estado sólido SATA III con velocidades de lectura hasta 550MB/s y escritura hasta 500MB/s. Factor de forma M.2 2280. MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 67,
+    "stock": 20,
+    "sku": "ALM-XIA-0210",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "xiaomi",
+      "elite",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 210,
+    "type": "simple",
+    "nombre": "Ratón Gaming Logitech X2",
+    "descripcion": "Ratón óptico para gaming con sensor de 16000 DPI, 8 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 68,
+    "stock": 9,
+    "sku": "PER-LOG-0211",
+    "categoria": "Periféricos",
+    "tags": [
+      "logitech",
+      "x2",
+      "periféricos"
+    ],
+    "precio_oferta": 57.8
+  },
+  {
+    "id": 211,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Corsair X2",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 117,
+    "stock": 18,
+    "sku": "PER-COR-0212",
+    "categoria": "Periféricos",
+    "tags": [
+      "corsair",
+      "x2",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 212,
+    "type": "variable",
+    "nombre": "Monitor 24\" Razer",
+    "descripcion": "Monitor FHD 1080p con tasa de refresco de 75Hz, tiempo de respuesta de 1ms, panel IPS, tecnología FreeSync Premium y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 214,
+    "stock": 19,
+    "sku": "MON-RAZ-0213",
+    "categoria": "Monitores",
+    "tags": [
+      "razer",
+      "x2",
+      "monitores"
+    ],
+    "precio_desde": 214,
+    "precio_hasta": 229,
+    "variations": [
+      {
+        "id": 2131,
+        "sku": "VAR-213-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 214,
+        "stock": 9,
+        "disponible": true
+      },
+      {
+        "id": 2132,
+        "sku": "VAR-213-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 224,
+        "stock": 6,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "type": "simple",
+    "nombre": "Auriculares HyperX X2",
+    "descripcion": "Auriculares con cable con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 30h de autonomía.",
+    "precio": 111,
+    "stock": 29,
+    "sku": "AUD-HYP-0214",
+    "categoria": "Audio",
+    "tags": [
+      "hyperx",
+      "x2",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 214,
+    "type": "simple",
+    "nombre": "SSD SteelSeries 32GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 4.0 con velocidades de lectura hasta 7000MB/s y escritura hasta 6500MB/s. Factor de forma 2.5\". MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 41,
+    "stock": 9,
+    "sku": "ALM-STE-0215",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "steelseries",
+      "x2",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 215,
+    "type": "simple",
+    "nombre": "Ratón Gaming Kingston V3",
+    "descripcion": "Ratón óptico para gaming con sensor de 25600 DPI, 11 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 51,
+    "stock": 9,
+    "sku": "PER-KIN-0216",
+    "categoria": "Periféricos",
+    "tags": [
+      "kingston",
+      "v3",
+      "periféricos"
+    ],
+    "precio_oferta": 43.35
+  },
+  {
+    "id": 216,
+    "type": "variable",
+    "nombre": "Teclado Mecánico Samsung V3",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 98,
+    "stock": 7,
+    "sku": "PER-SAM-0217",
+    "categoria": "Periféricos",
+    "tags": [
+      "samsung",
+      "v3",
+      "periféricos"
+    ],
+    "precio_desde": 98,
+    "precio_hasta": 113,
+    "variations": [
+      {
+        "id": 2171,
+        "sku": "VAR-217-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 98,
+        "stock": 3,
+        "disponible": true
+      },
+      {
+        "id": 2172,
+        "sku": "VAR-217-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 108,
+        "stock": 2,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "type": "simple",
+    "nombre": "Monitor 32\" LG",
+    "descripcion": "Monitor 4K UHD con tasa de refresco de 144Hz, tiempo de respuesta de 1ms, panel VA, tecnología G-Sync Compatible y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 194,
+    "stock": 12,
+    "sku": "MON-LG-0218",
+    "categoria": "Monitores",
+    "tags": [
+      "lg",
+      "v3",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 218,
+    "type": "simple",
+    "nombre": "Auriculares AOC V3",
+    "descripcion": "Auriculares inalámbrico con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 20h de autonomía.",
+    "precio": 87,
+    "stock": 12,
+    "sku": "AUD-AOC-0219",
+    "categoria": "Audio",
+    "tags": [
+      "aoc",
+      "v3",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 219,
+    "type": "simple",
+    "nombre": "SSD Xiaomi 27GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 3.0 con velocidades de lectura hasta 3500MB/s y escritura hasta 3000MB/s. Factor de forma M.2 2280. MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 93,
+    "stock": 14,
+    "sku": "ALM-XIA-0220",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "xiaomi",
+      "v3",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 220,
+    "type": "variable",
+    "nombre": "Ratón Gaming Logitech Ultra",
+    "descripcion": "Ratón óptico para gaming con sensor de 6400 DPI, 6 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 99,
+    "stock": 2,
+    "sku": "PER-LOG-0221",
+    "categoria": "Periféricos",
+    "tags": [
+      "logitech",
+      "ultra",
+      "periféricos"
+    ],
+    "precio_desde": 99,
+    "precio_hasta": 114,
+    "variations": [
+      {
+        "id": 2211,
+        "sku": "VAR-221-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 99,
+        "stock": 1,
+        "disponible": true
+      },
+      {
+        "id": 2212,
+        "sku": "VAR-221-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 109,
+        "stock": 0,
+        "disponible": false
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Corsair Ultra",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 67,
+    "stock": 6,
+    "sku": "PER-COR-0222",
+    "categoria": "Periféricos",
+    "tags": [
+      "corsair",
+      "ultra",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 222,
+    "type": "simple",
+    "nombre": "Monitor 27\" Razer",
+    "descripcion": "Monitor QHD 1440p con tasa de refresco de 165Hz, tiempo de respuesta de 1ms, panel TN, tecnología FreeSync Premium y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 179,
+    "stock": 25,
+    "sku": "MON-RAZ-0223",
+    "categoria": "Monitores",
+    "tags": [
+      "razer",
+      "ultra",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 223,
+    "type": "simple",
+    "nombre": "Auriculares HyperX Ultra",
+    "descripcion": "Auriculares con cable con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 50h de autonomía.",
+    "precio": 83,
+    "stock": 27,
+    "sku": "AUD-HYP-0224",
+    "categoria": "Audio",
+    "tags": [
+      "hyperx",
+      "ultra",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 224,
+    "type": "variable",
+    "nombre": "SSD SteelSeries 24GB",
+    "descripcion": "Unidad de estado sólido SATA III con velocidades de lectura hasta 550MB/s y escritura hasta 500MB/s. Factor de forma 2.5\". MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 87,
+    "stock": 14,
+    "sku": "ALM-STE-0225",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "steelseries",
+      "ultra",
+      "almacenamiento"
+    ],
+    "precio_desde": 87,
+    "precio_hasta": 102,
+    "variations": [
+      {
+        "id": 2251,
+        "sku": "VAR-225-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 87,
+        "stock": 7,
+        "disponible": true
+      },
+      {
+        "id": 2252,
+        "sku": "VAR-225-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 97,
+        "stock": 4,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 225,
+    "type": "simple",
+    "nombre": "Ratón Gaming Kingston Mini",
+    "descripcion": "Ratón óptico para gaming con sensor de 12000 DPI, 7 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 83,
+    "stock": 8,
+    "sku": "PER-KIN-0226",
+    "categoria": "Periféricos",
+    "tags": [
+      "kingston",
+      "mini",
+      "periféricos"
+    ],
+    "precio_oferta": 70.55
+  },
+  {
+    "id": 226,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Samsung Mini",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 111,
+    "stock": 0,
+    "sku": "PER-SAM-0227",
+    "categoria": "Periféricos",
+    "tags": [
+      "samsung",
+      "mini",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 227,
+    "type": "simple",
+    "nombre": "Monitor 24\" LG",
+    "descripcion": "Monitor FHD 1080p con tasa de refresco de 240Hz, tiempo de respuesta de 1ms, panel OLED, tecnología G-Sync Compatible y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 214,
+    "stock": 15,
+    "sku": "MON-LG-0228",
+    "categoria": "Monitores",
+    "tags": [
+      "lg",
+      "mini",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 228,
+    "type": "variable",
+    "nombre": "Auriculares AOC Mini",
+    "descripcion": "Auriculares inalámbrico con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 30h de autonomía.",
+    "precio": 61,
+    "stock": 9,
+    "sku": "AUD-AOC-0229",
+    "categoria": "Audio",
+    "tags": [
+      "aoc",
+      "mini",
+      "audio"
+    ],
+    "precio_desde": 61,
+    "precio_hasta": 76,
+    "variations": [
+      {
+        "id": 2291,
+        "sku": "VAR-229-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 61,
+        "stock": 4,
+        "disponible": true
+      },
+      {
+        "id": 2292,
+        "sku": "VAR-229-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 71,
+        "stock": 3,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 229,
+    "type": "simple",
+    "nombre": "SSD Xiaomi 32GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 4.0 con velocidades de lectura hasta 7000MB/s y escritura hasta 6500MB/s. Factor de forma M.2 2280. MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 50,
+    "stock": 24,
+    "sku": "ALM-XIA-0230",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "xiaomi",
+      "mini",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 230,
+    "type": "simple",
+    "nombre": "Ratón Gaming Logitech Max",
+    "descripcion": "Ratón óptico para gaming con sensor de 16000 DPI, 8 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 63,
+    "stock": 24,
+    "sku": "PER-LOG-0231",
+    "categoria": "Periféricos",
+    "tags": [
+      "logitech",
+      "max",
+      "periféricos"
+    ],
+    "precio_oferta": 53.55
+  },
+  {
+    "id": 231,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Corsair Max",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 106,
+    "stock": 25,
+    "sku": "PER-COR-0232",
+    "categoria": "Periféricos",
+    "tags": [
+      "corsair",
+      "max",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 232,
+    "type": "variable",
+    "nombre": "Monitor 32\" Razer",
+    "descripcion": "Monitor 4K UHD con tasa de refresco de 75Hz, tiempo de respuesta de 1ms, panel IPS, tecnología FreeSync Premium y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 203,
+    "stock": 26,
+    "sku": "MON-RAZ-0233",
+    "categoria": "Monitores",
+    "tags": [
+      "razer",
+      "max",
+      "monitores"
+    ],
+    "precio_desde": 203,
+    "precio_hasta": 218,
+    "variations": [
+      {
+        "id": 2331,
+        "sku": "VAR-233-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 203,
+        "stock": 13,
+        "disponible": true
+      },
+      {
+        "id": 2332,
+        "sku": "VAR-233-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 213,
+        "stock": 8,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 233,
+    "type": "simple",
+    "nombre": "Auriculares HyperX Max",
+    "descripcion": "Auriculares con cable con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 20h de autonomía.",
+    "precio": 114,
+    "stock": 6,
+    "sku": "AUD-HYP-0234",
+    "categoria": "Audio",
+    "tags": [
+      "hyperx",
+      "max",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 234,
+    "type": "simple",
+    "nombre": "SSD SteelSeries 27GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 3.0 con velocidades de lectura hasta 3500MB/s y escritura hasta 3000MB/s. Factor de forma 2.5\". MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 103,
+    "stock": 17,
+    "sku": "ALM-STE-0235",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "steelseries",
+      "max",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 235,
+    "type": "simple",
+    "nombre": "Ratón Gaming Kingston RGB",
+    "descripcion": "Ratón óptico para gaming con sensor de 25600 DPI, 11 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 52,
+    "stock": 21,
+    "sku": "PER-KIN-0236",
+    "categoria": "Periféricos",
+    "tags": [
+      "kingston",
+      "rgb",
+      "periféricos"
+    ],
+    "precio_oferta": 44.2
+  },
+  {
+    "id": 236,
+    "type": "variable",
+    "nombre": "Teclado Mecánico Samsung RGB",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 86,
+    "stock": 29,
+    "sku": "PER-SAM-0237",
+    "categoria": "Periféricos",
+    "tags": [
+      "samsung",
+      "rgb",
+      "periféricos"
+    ],
+    "precio_desde": 86,
+    "precio_hasta": 101,
+    "variations": [
+      {
+        "id": 2371,
+        "sku": "VAR-237-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 86,
+        "stock": 14,
+        "disponible": true
+      },
+      {
+        "id": 2372,
+        "sku": "VAR-237-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 96,
+        "stock": 9,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 237,
+    "type": "simple",
+    "nombre": "Monitor 27\" LG",
+    "descripcion": "Monitor QHD 1440p con tasa de refresco de 144Hz, tiempo de respuesta de 1ms, panel VA, tecnología G-Sync Compatible y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 177,
+    "stock": 17,
+    "sku": "MON-LG-0238",
+    "categoria": "Monitores",
+    "tags": [
+      "lg",
+      "rgb",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 238,
+    "type": "simple",
+    "nombre": "Auriculares AOC RGB",
+    "descripcion": "Auriculares inalámbrico con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 50h de autonomía.",
+    "precio": 91,
+    "stock": 1,
+    "sku": "AUD-AOC-0239",
+    "categoria": "Audio",
+    "tags": [
+      "aoc",
+      "rgb",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 239,
+    "type": "simple",
+    "nombre": "SSD Xiaomi 24GB",
+    "descripcion": "Unidad de estado sólido SATA III con velocidades de lectura hasta 550MB/s y escritura hasta 500MB/s. Factor de forma M.2 2280. MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 81,
+    "stock": 1,
+    "sku": "ALM-XIA-0240",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "xiaomi",
+      "rgb",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 240,
+    "type": "variable",
+    "nombre": "Ratón Gaming Logitech Wireless",
+    "descripcion": "Ratón óptico para gaming con sensor de 6400 DPI, 6 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 95,
+    "stock": 17,
+    "sku": "PER-LOG-0241",
+    "categoria": "Periféricos",
+    "tags": [
+      "logitech",
+      "wireless",
+      "periféricos"
+    ],
+    "precio_desde": 95,
+    "precio_hasta": 110,
+    "variations": [
+      {
+        "id": 2411,
+        "sku": "VAR-241-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 95,
+        "stock": 8,
+        "disponible": true
+      },
+      {
+        "id": 2412,
+        "sku": "VAR-241-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 105,
+        "stock": 5,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 241,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Corsair Wireless",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 136,
+    "stock": 8,
+    "sku": "PER-COR-0242",
+    "categoria": "Periféricos",
+    "tags": [
+      "corsair",
+      "wireless",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 242,
+    "type": "simple",
+    "nombre": "Monitor 24\" Razer",
+    "descripcion": "Monitor FHD 1080p con tasa de refresco de 165Hz, tiempo de respuesta de 1ms, panel TN, tecnología FreeSync Premium y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 158,
+    "stock": 7,
+    "sku": "MON-RAZ-0243",
+    "categoria": "Monitores",
+    "tags": [
+      "razer",
+      "wireless",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 243,
+    "type": "simple",
+    "nombre": "Auriculares HyperX Wireless",
+    "descripcion": "Auriculares con cable con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 30h de autonomía.",
+    "precio": 57,
+    "stock": 19,
+    "sku": "AUD-HYP-0244",
+    "categoria": "Audio",
+    "tags": [
+      "hyperx",
+      "wireless",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 244,
+    "type": "variable",
+    "nombre": "SSD SteelSeries 32GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 4.0 con velocidades de lectura hasta 7000MB/s y escritura hasta 6500MB/s. Factor de forma 2.5\". MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 60,
+    "stock": 7,
+    "sku": "ALM-STE-0245",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "steelseries",
+      "wireless",
+      "almacenamiento"
+    ],
+    "precio_desde": 60,
+    "precio_hasta": 75,
+    "variations": [
+      {
+        "id": 2451,
+        "sku": "VAR-245-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 60,
+        "stock": 3,
+        "disponible": true
+      },
+      {
+        "id": 2452,
+        "sku": "VAR-245-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 70,
+        "stock": 2,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 245,
+    "type": "simple",
+    "nombre": "Ratón Gaming Kingston Swift",
+    "descripcion": "Ratón óptico para gaming con sensor de 12000 DPI, 7 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 80,
+    "stock": 20,
+    "sku": "PER-KIN-0246",
+    "categoria": "Periféricos",
+    "tags": [
+      "kingston",
+      "swift",
+      "periféricos"
+    ],
+    "precio_oferta": 68
+  },
+  {
+    "id": 246,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Samsung Swift",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 100,
+    "stock": 16,
+    "sku": "PER-SAM-0247",
+    "categoria": "Periféricos",
+    "tags": [
+      "samsung",
+      "swift",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 247,
+    "type": "simple",
+    "nombre": "Monitor 32\" LG",
+    "descripcion": "Monitor 4K UHD con tasa de refresco de 240Hz, tiempo de respuesta de 1ms, panel OLED, tecnología G-Sync Compatible y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 207,
+    "stock": 28,
+    "sku": "MON-LG-0248",
+    "categoria": "Monitores",
+    "tags": [
+      "lg",
+      "swift",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 248,
+    "type": "variable",
+    "nombre": "Auriculares AOC Swift",
+    "descripcion": "Auriculares inalámbrico con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 20h de autonomía.",
+    "precio": 122,
+    "stock": 3,
+    "sku": "AUD-AOC-0249",
+    "categoria": "Audio",
+    "tags": [
+      "aoc",
+      "swift",
+      "audio"
+    ],
+    "precio_desde": 122,
+    "precio_hasta": 137,
+    "variations": [
+      {
+        "id": 2491,
+        "sku": "VAR-249-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 122,
+        "stock": 1,
+        "disponible": true
+      },
+      {
+        "id": 2492,
+        "sku": "VAR-249-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 132,
+        "stock": 1,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 249,
+    "type": "simple",
+    "nombre": "SSD Xiaomi 27GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 3.0 con velocidades de lectura hasta 3500MB/s y escritura hasta 3000MB/s. Factor de forma M.2 2280. MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 59,
+    "stock": 12,
+    "sku": "ALM-XIA-0250",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "xiaomi",
+      "swift",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 250,
+    "type": "simple",
+    "nombre": "Ratón Gaming Logitech Pro",
+    "descripcion": "Ratón óptico para gaming con sensor de 16000 DPI, 8 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 54,
+    "stock": 2,
+    "sku": "PER-LOG-0251",
+    "categoria": "Periféricos",
+    "tags": [
+      "logitech",
+      "pro",
+      "periféricos"
+    ],
+    "precio_oferta": 45.9
+  },
+  {
+    "id": 251,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Corsair Pro",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 97,
+    "stock": 10,
+    "sku": "PER-COR-0252",
+    "categoria": "Periféricos",
+    "tags": [
+      "corsair",
+      "pro",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 252,
+    "type": "variable",
+    "nombre": "Monitor 27\" Razer",
+    "descripcion": "Monitor QHD 1440p con tasa de refresco de 75Hz, tiempo de respuesta de 1ms, panel IPS, tecnología FreeSync Premium y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 194,
+    "stock": 21,
+    "sku": "MON-RAZ-0253",
+    "categoria": "Monitores",
+    "tags": [
+      "razer",
+      "pro",
+      "monitores"
+    ],
+    "precio_desde": 194,
+    "precio_hasta": 209,
+    "variations": [
+      {
+        "id": 2531,
+        "sku": "VAR-253-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 194,
+        "stock": 10,
+        "disponible": true
+      },
+      {
+        "id": 2532,
+        "sku": "VAR-253-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 204,
+        "stock": 7,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 253,
+    "type": "simple",
+    "nombre": "Auriculares HyperX Pro",
+    "descripcion": "Auriculares con cable con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 50h de autonomía.",
+    "precio": 93,
+    "stock": 24,
+    "sku": "AUD-HYP-0254",
+    "categoria": "Audio",
+    "tags": [
+      "hyperx",
+      "pro",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 254,
+    "type": "simple",
+    "nombre": "SSD SteelSeries 24GB",
+    "descripcion": "Unidad de estado sólido SATA III con velocidades de lectura hasta 550MB/s y escritura hasta 500MB/s. Factor de forma 2.5\". MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 109,
+    "stock": 20,
+    "sku": "ALM-STE-0255",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "steelseries",
+      "pro",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 255,
+    "type": "simple",
+    "nombre": "Ratón Gaming Kingston Elite",
+    "descripcion": "Ratón óptico para gaming con sensor de 25600 DPI, 11 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 100,
+    "stock": 6,
+    "sku": "PER-KIN-0256",
+    "categoria": "Periféricos",
+    "tags": [
+      "kingston",
+      "elite",
+      "periféricos"
+    ],
+    "precio_oferta": 85
+  },
+  {
+    "id": 256,
+    "type": "variable",
+    "nombre": "Teclado Mecánico Samsung Elite",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 70,
+    "stock": 10,
+    "sku": "PER-SAM-0257",
+    "categoria": "Periféricos",
+    "tags": [
+      "samsung",
+      "elite",
+      "periféricos"
+    ],
+    "precio_desde": 70,
+    "precio_hasta": 85,
+    "variations": [
+      {
+        "id": 2571,
+        "sku": "VAR-257-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 70,
+        "stock": 5,
+        "disponible": true
+      },
+      {
+        "id": 2572,
+        "sku": "VAR-257-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 80,
+        "stock": 3,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 257,
+    "type": "simple",
+    "nombre": "Monitor 24\" LG",
+    "descripcion": "Monitor FHD 1080p con tasa de refresco de 144Hz, tiempo de respuesta de 1ms, panel VA, tecnología G-Sync Compatible y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 173,
+    "stock": 1,
+    "sku": "MON-LG-0258",
+    "categoria": "Monitores",
+    "tags": [
+      "lg",
+      "elite",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 258,
+    "type": "simple",
+    "nombre": "Auriculares AOC Elite",
+    "descripcion": "Auriculares inalámbrico con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 30h de autonomía.",
+    "precio": 77,
+    "stock": 11,
+    "sku": "AUD-AOC-0259",
+    "categoria": "Audio",
+    "tags": [
+      "aoc",
+      "elite",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 259,
+    "type": "simple",
+    "nombre": "SSD Xiaomi 32GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 4.0 con velocidades de lectura hasta 7000MB/s y escritura hasta 6500MB/s. Factor de forma M.2 2280. MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 71,
+    "stock": 7,
+    "sku": "ALM-XIA-0260",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "xiaomi",
+      "elite",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 260,
+    "type": "variable",
+    "nombre": "Ratón Gaming Logitech X2",
+    "descripcion": "Ratón óptico para gaming con sensor de 6400 DPI, 6 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 76,
+    "stock": 23,
+    "sku": "PER-LOG-0261",
+    "categoria": "Periféricos",
+    "tags": [
+      "logitech",
+      "x2",
+      "periféricos"
+    ],
+    "precio_desde": 76,
+    "precio_hasta": 91,
+    "variations": [
+      {
+        "id": 2611,
+        "sku": "VAR-261-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 76,
+        "stock": 11,
+        "disponible": true
+      },
+      {
+        "id": 2612,
+        "sku": "VAR-261-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 86,
+        "stock": 7,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 261,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Corsair X2",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 110,
+    "stock": 0,
+    "sku": "PER-COR-0262",
+    "categoria": "Periféricos",
+    "tags": [
+      "corsair",
+      "x2",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 262,
+    "type": "simple",
+    "nombre": "Monitor 32\" Razer",
+    "descripcion": "Monitor 4K UHD con tasa de refresco de 165Hz, tiempo de respuesta de 1ms, panel TN, tecnología FreeSync Premium y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 213,
+    "stock": 22,
+    "sku": "MON-RAZ-0263",
+    "categoria": "Monitores",
+    "tags": [
+      "razer",
+      "x2",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 263,
+    "type": "simple",
+    "nombre": "Auriculares HyperX X2",
+    "descripcion": "Auriculares con cable con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 20h de autonomía.",
+    "precio": 51,
+    "stock": 10,
+    "sku": "AUD-HYP-0264",
+    "categoria": "Audio",
+    "tags": [
+      "hyperx",
+      "x2",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 264,
+    "type": "variable",
+    "nombre": "SSD SteelSeries 27GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 3.0 con velocidades de lectura hasta 3500MB/s y escritura hasta 3000MB/s. Factor de forma 2.5\". MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 67,
+    "stock": 18,
+    "sku": "ALM-STE-0265",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "steelseries",
+      "x2",
+      "almacenamiento"
+    ],
+    "precio_desde": 67,
+    "precio_hasta": 82,
+    "variations": [
+      {
+        "id": 2651,
+        "sku": "VAR-265-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 67,
+        "stock": 9,
+        "disponible": true
+      },
+      {
+        "id": 2652,
+        "sku": "VAR-265-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 77,
+        "stock": 6,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 265,
+    "type": "simple",
+    "nombre": "Ratón Gaming Kingston V3",
+    "descripcion": "Ratón óptico para gaming con sensor de 12000 DPI, 7 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 65,
+    "stock": 6,
+    "sku": "PER-KIN-0266",
+    "categoria": "Periféricos",
+    "tags": [
+      "kingston",
+      "v3",
+      "periféricos"
+    ],
+    "precio_oferta": 55.25
+  },
+  {
+    "id": 266,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Samsung V3",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 95,
+    "stock": 0,
+    "sku": "PER-SAM-0267",
+    "categoria": "Periféricos",
+    "tags": [
+      "samsung",
+      "v3",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 267,
+    "type": "simple",
+    "nombre": "Monitor 27\" LG",
+    "descripcion": "Monitor QHD 1440p con tasa de refresco de 240Hz, tiempo de respuesta de 1ms, panel OLED, tecnología G-Sync Compatible y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 202,
+    "stock": 15,
+    "sku": "MON-LG-0268",
+    "categoria": "Monitores",
+    "tags": [
+      "lg",
+      "v3",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 268,
+    "type": "variable",
+    "nombre": "Auriculares AOC V3",
+    "descripcion": "Auriculares inalámbrico con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 50h de autonomía.",
+    "precio": 106,
+    "stock": 8,
+    "sku": "AUD-AOC-0269",
+    "categoria": "Audio",
+    "tags": [
+      "aoc",
+      "v3",
+      "audio"
+    ],
+    "precio_desde": 106,
+    "precio_hasta": 121,
+    "variations": [
+      {
+        "id": 2691,
+        "sku": "VAR-269-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 106,
+        "stock": 4,
+        "disponible": true
+      },
+      {
+        "id": 2692,
+        "sku": "VAR-269-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 116,
+        "stock": 2,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 269,
+    "type": "simple",
+    "nombre": "SSD Xiaomi 24GB",
+    "descripcion": "Unidad de estado sólido SATA III con velocidades de lectura hasta 550MB/s y escritura hasta 500MB/s. Factor de forma M.2 2280. MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 110,
+    "stock": 7,
+    "sku": "ALM-XIA-0270",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "xiaomi",
+      "v3",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 270,
+    "type": "simple",
+    "nombre": "Ratón Gaming Logitech Ultra",
+    "descripcion": "Ratón óptico para gaming con sensor de 16000 DPI, 8 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 53,
+    "stock": 1,
+    "sku": "PER-LOG-0271",
+    "categoria": "Periféricos",
+    "tags": [
+      "logitech",
+      "ultra",
+      "periféricos"
+    ],
+    "precio_oferta": 45.05
+  },
+  {
+    "id": 271,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Corsair Ultra",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 89,
+    "stock": 10,
+    "sku": "PER-COR-0272",
+    "categoria": "Periféricos",
+    "tags": [
+      "corsair",
+      "ultra",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 272,
+    "type": "variable",
+    "nombre": "Monitor 24\" Razer",
+    "descripcion": "Monitor FHD 1080p con tasa de refresco de 75Hz, tiempo de respuesta de 1ms, panel IPS, tecnología FreeSync Premium y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 187,
+    "stock": 5,
+    "sku": "MON-RAZ-0273",
+    "categoria": "Monitores",
+    "tags": [
+      "razer",
+      "ultra",
+      "monitores"
+    ],
+    "precio_desde": 187,
+    "precio_hasta": 202,
+    "variations": [
+      {
+        "id": 2731,
+        "sku": "VAR-273-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 187,
+        "stock": 2,
+        "disponible": true
+      },
+      {
+        "id": 2732,
+        "sku": "VAR-273-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 197,
+        "stock": 1,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 273,
+    "type": "simple",
+    "nombre": "Auriculares HyperX Ultra",
+    "descripcion": "Auriculares con cable con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 30h de autonomía.",
+    "precio": 92,
+    "stock": 6,
+    "sku": "AUD-HYP-0274",
+    "categoria": "Audio",
+    "tags": [
+      "hyperx",
+      "ultra",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 274,
+    "type": "simple",
+    "nombre": "SSD SteelSeries 32GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 4.0 con velocidades de lectura hasta 7000MB/s y escritura hasta 6500MB/s. Factor de forma 2.5\". MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 86,
+    "stock": 5,
+    "sku": "ALM-STE-0275",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "steelseries",
+      "ultra",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 275,
+    "type": "simple",
+    "nombre": "Ratón Gaming Kingston Mini",
+    "descripcion": "Ratón óptico para gaming con sensor de 25600 DPI, 11 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 88,
+    "stock": 2,
+    "sku": "PER-KIN-0276",
+    "categoria": "Periféricos",
+    "tags": [
+      "kingston",
+      "mini",
+      "periféricos"
+    ],
+    "precio_oferta": 74.8
+  },
+  {
+    "id": 276,
+    "type": "variable",
+    "nombre": "Teclado Mecánico Samsung Mini",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 133,
+    "stock": 14,
+    "sku": "PER-SAM-0277",
+    "categoria": "Periféricos",
+    "tags": [
+      "samsung",
+      "mini",
+      "periféricos"
+    ],
+    "precio_desde": 133,
+    "precio_hasta": 148,
+    "variations": [
+      {
+        "id": 2771,
+        "sku": "VAR-277-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 133,
+        "stock": 7,
+        "disponible": true
+      },
+      {
+        "id": 2772,
+        "sku": "VAR-277-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 143,
+        "stock": 4,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 277,
+    "type": "simple",
+    "nombre": "Monitor 32\" LG",
+    "descripcion": "Monitor 4K UHD con tasa de refresco de 144Hz, tiempo de respuesta de 1ms, panel VA, tecnología G-Sync Compatible y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 163,
+    "stock": 20,
+    "sku": "MON-LG-0278",
+    "categoria": "Monitores",
+    "tags": [
+      "lg",
+      "mini",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 278,
+    "type": "simple",
+    "nombre": "Auriculares AOC Mini",
+    "descripcion": "Auriculares inalámbrico con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 20h de autonomía.",
+    "precio": 56,
+    "stock": 1,
+    "sku": "AUD-AOC-0279",
+    "categoria": "Audio",
+    "tags": [
+      "aoc",
+      "mini",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 279,
+    "type": "simple",
+    "nombre": "SSD Xiaomi 27GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 3.0 con velocidades de lectura hasta 3500MB/s y escritura hasta 3000MB/s. Factor de forma M.2 2280. MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 63,
+    "stock": 11,
+    "sku": "ALM-XIA-0280",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "xiaomi",
+      "mini",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 280,
+    "type": "variable",
+    "nombre": "Ratón Gaming Logitech Max",
+    "descripcion": "Ratón óptico para gaming con sensor de 6400 DPI, 6 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 74,
+    "stock": 1,
+    "sku": "PER-LOG-0281",
+    "categoria": "Periféricos",
+    "tags": [
+      "logitech",
+      "max",
+      "periféricos"
+    ],
+    "precio_desde": 74,
+    "precio_hasta": 89,
+    "variations": [
+      {
+        "id": 2811,
+        "sku": "VAR-281-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 74,
+        "stock": 0,
+        "disponible": true
+      },
+      {
+        "id": 2812,
+        "sku": "VAR-281-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 84,
+        "stock": 0,
+        "disponible": false
+      }
+    ]
+  },
+  {
+    "id": 281,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Corsair Max",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 101,
+    "stock": 12,
+    "sku": "PER-COR-0282",
+    "categoria": "Periféricos",
+    "tags": [
+      "corsair",
+      "max",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 282,
+    "type": "simple",
+    "nombre": "Monitor 27\" Razer",
+    "descripcion": "Monitor QHD 1440p con tasa de refresco de 165Hz, tiempo de respuesta de 1ms, panel TN, tecnología FreeSync Premium y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 207,
+    "stock": 28,
+    "sku": "MON-RAZ-0283",
+    "categoria": "Monitores",
+    "tags": [
+      "razer",
+      "max",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 283,
+    "type": "simple",
+    "nombre": "Auriculares HyperX Max",
+    "descripcion": "Auriculares con cable con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 50h de autonomía.",
+    "precio": 112,
+    "stock": 29,
+    "sku": "AUD-HYP-0284",
+    "categoria": "Audio",
+    "tags": [
+      "hyperx",
+      "max",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 284,
+    "type": "variable",
+    "nombre": "SSD SteelSeries 24GB",
+    "descripcion": "Unidad de estado sólido SATA III con velocidades de lectura hasta 550MB/s y escritura hasta 500MB/s. Factor de forma 2.5\". MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 52,
+    "stock": 8,
+    "sku": "ALM-STE-0285",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "steelseries",
+      "max",
+      "almacenamiento"
+    ],
+    "precio_desde": 52,
+    "precio_hasta": 67,
+    "variations": [
+      {
+        "id": 2851,
+        "sku": "VAR-285-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 52,
+        "stock": 4,
+        "disponible": true
+      },
+      {
+        "id": 2852,
+        "sku": "VAR-285-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 62,
+        "stock": 2,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 285,
+    "type": "simple",
+    "nombre": "Ratón Gaming Kingston RGB",
+    "descripcion": "Ratón óptico para gaming con sensor de 12000 DPI, 7 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 57,
+    "stock": 6,
+    "sku": "PER-KIN-0286",
+    "categoria": "Periféricos",
+    "tags": [
+      "kingston",
+      "rgb",
+      "periféricos"
+    ],
+    "precio_oferta": 48.45
+  },
+  {
+    "id": 286,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Samsung RGB",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 82,
+    "stock": 6,
+    "sku": "PER-SAM-0287",
+    "categoria": "Periféricos",
+    "tags": [
+      "samsung",
+      "rgb",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 287,
+    "type": "simple",
+    "nombre": "Monitor 24\" LG",
+    "descripcion": "Monitor FHD 1080p con tasa de refresco de 240Hz, tiempo de respuesta de 1ms, panel OLED, tecnología G-Sync Compatible y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 199,
+    "stock": 4,
+    "sku": "MON-LG-0288",
+    "categoria": "Monitores",
+    "tags": [
+      "lg",
+      "rgb",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 288,
+    "type": "variable",
+    "nombre": "Auriculares AOC RGB",
+    "descripcion": "Auriculares inalámbrico con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 30h de autonomía.",
+    "precio": 96,
+    "stock": 5,
+    "sku": "AUD-AOC-0289",
+    "categoria": "Audio",
+    "tags": [
+      "aoc",
+      "rgb",
+      "audio"
+    ],
+    "precio_desde": 96,
+    "precio_hasta": 111,
+    "variations": [
+      {
+        "id": 2891,
+        "sku": "VAR-289-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 96,
+        "stock": 2,
+        "disponible": true
+      },
+      {
+        "id": 2892,
+        "sku": "VAR-289-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 106,
+        "stock": 1,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 289,
+    "type": "simple",
+    "nombre": "SSD Xiaomi 32GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 4.0 con velocidades de lectura hasta 7000MB/s y escritura hasta 6500MB/s. Factor de forma M.2 2280. MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 97,
+    "stock": 21,
+    "sku": "ALM-XIA-0290",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "xiaomi",
+      "rgb",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 290,
+    "type": "simple",
+    "nombre": "Ratón Gaming Logitech Wireless",
+    "descripcion": "Ratón óptico para gaming con sensor de 16000 DPI, 8 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 97,
+    "stock": 19,
+    "sku": "PER-LOG-0291",
+    "categoria": "Periféricos",
+    "tags": [
+      "logitech",
+      "wireless",
+      "periféricos"
+    ],
+    "precio_oferta": 82.45
+  },
+  {
+    "id": 291,
+    "type": "simple",
+    "nombre": "Teclado Mecánico Corsair Wireless",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 74,
+    "stock": 1,
+    "sku": "PER-COR-0292",
+    "categoria": "Periféricos",
+    "tags": [
+      "corsair",
+      "wireless",
+      "periféricos"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 292,
+    "type": "variable",
+    "nombre": "Monitor 32\" Razer",
+    "descripcion": "Monitor 4K UHD con tasa de refresco de 75Hz, tiempo de respuesta de 1ms, panel IPS, tecnología FreeSync Premium y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 166,
+    "stock": 1,
+    "sku": "MON-RAZ-0293",
+    "categoria": "Monitores",
+    "tags": [
+      "razer",
+      "wireless",
+      "monitores"
+    ],
+    "precio_desde": 166,
+    "precio_hasta": 181,
+    "variations": [
+      {
+        "id": 2931,
+        "sku": "VAR-293-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 166,
+        "stock": 0,
+        "disponible": true
+      },
+      {
+        "id": 2932,
+        "sku": "VAR-293-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 176,
+        "stock": 0,
+        "disponible": false
+      }
+    ]
+  },
+  {
+    "id": 293,
+    "type": "simple",
+    "nombre": "Auriculares HyperX Wireless",
+    "descripcion": "Auriculares con cable con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 20h de autonomía.",
+    "precio": 79,
+    "stock": 21,
+    "sku": "AUD-HYP-0294",
+    "categoria": "Audio",
+    "tags": [
+      "hyperx",
+      "wireless",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 294,
+    "type": "simple",
+    "nombre": "SSD SteelSeries 27GB",
+    "descripcion": "Unidad de estado sólido NVMe PCIe 3.0 con velocidades de lectura hasta 3500MB/s y escritura hasta 3000MB/s. Factor de forma 2.5\". MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 82,
+    "stock": 2,
+    "sku": "ALM-STE-0295",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "steelseries",
+      "wireless",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 295,
+    "type": "simple",
+    "nombre": "Ratón Gaming Kingston Swift",
+    "descripcion": "Ratón óptico para gaming con sensor de 25600 DPI, 11 botones programables, retroiluminación RGB de 16.7 millones de colores y cable trenzado de 1.8m. Compatible con Windows, macOS y Linux. Software de configuración incluido.",
+    "precio": 85,
+    "stock": 25,
+    "sku": "PER-KIN-0296",
+    "categoria": "Periféricos",
+    "tags": [
+      "kingston",
+      "swift",
+      "periféricos"
+    ],
+    "precio_oferta": 72.25
+  },
+  {
+    "id": 296,
+    "type": "variable",
+    "nombre": "Teclado Mecánico Samsung Swift",
+    "descripcion": "Teclado mecánico con switches Cherry MX Blue, retroiluminación RGB personalizable por tecla, construcción de aluminio, reposamuñecas magnético extraíble. Anti-ghosting completo, 100% rollover.",
+    "precio": 117,
+    "stock": 20,
+    "sku": "PER-SAM-0297",
+    "categoria": "Periféricos",
+    "tags": [
+      "samsung",
+      "swift",
+      "periféricos"
+    ],
+    "precio_desde": 117,
+    "precio_hasta": 132,
+    "variations": [
+      {
+        "id": 2971,
+        "sku": "VAR-297-A",
+        "atributos": {
+          "color": "Negro"
+        },
+        "precio": 117,
+        "stock": 10,
+        "disponible": true
+      },
+      {
+        "id": 2972,
+        "sku": "VAR-297-B",
+        "atributos": {
+          "color": "Blanco"
+        },
+        "precio": 127,
+        "stock": 6,
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 297,
+    "type": "simple",
+    "nombre": "Monitor 27\" LG",
+    "descripcion": "Monitor QHD 1440p con tasa de refresco de 144Hz, tiempo de respuesta de 1ms, panel VA, tecnología G-Sync Compatible y ajuste de altura, inclinación y rotación. Incluye cable HDMI y DisplayPort.",
+    "precio": 227,
+    "stock": 19,
+    "sku": "MON-LG-0298",
+    "categoria": "Monitores",
+    "tags": [
+      "lg",
+      "swift",
+      "monitores"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 298,
+    "type": "simple",
+    "nombre": "Auriculares AOC Swift",
+    "descripcion": "Auriculares inalámbrico con sonido envolvente 7.1 virtual, micrófono retráctil con cancelación de ruido, almohadillas de espuma viscoelástica. 50h de autonomía.",
+    "precio": 48,
+    "stock": 2,
+    "sku": "AUD-AOC-0299",
+    "categoria": "Audio",
+    "tags": [
+      "aoc",
+      "swift",
+      "audio"
+    ],
+    "precio_oferta": null
+  },
+  {
+    "id": 299,
+    "type": "simple",
+    "nombre": "SSD Xiaomi 24GB",
+    "descripcion": "Unidad de estado sólido SATA III con velocidades de lectura hasta 550MB/s y escritura hasta 500MB/s. Factor de forma M.2 2280. MTBF: 1.500.000 horas. Garantía 5 años.",
+    "precio": 50,
+    "stock": 0,
+    "sku": "ALM-XIA-0300",
+    "categoria": "Almacenamiento",
+    "tags": [
+      "xiaomi",
+      "swift",
+      "almacenamiento"
+    ],
+    "precio_oferta": null
+  }
+]
