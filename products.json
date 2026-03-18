@@ -24,7 +24,8 @@
         },
         "precio": 47,
         "stock": 5,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2011/400/400"
       },
       {
         "id": 2012,
@@ -34,9 +35,11 @@
         },
         "precio": 57,
         "stock": 3,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2012/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-200/400/400"
   },
   {
     "id": 201,
@@ -52,7 +55,8 @@
       "pro",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-201/400/400"
   },
   {
     "id": 202,
@@ -68,7 +72,8 @@
       "pro",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-202/400/400"
   },
   {
     "id": 203,
@@ -84,7 +89,8 @@
       "pro",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-203/400/400"
   },
   {
     "id": 204,
@@ -111,7 +117,8 @@
         },
         "precio": 96,
         "stock": 4,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2051/400/400"
       },
       {
         "id": 2052,
@@ -121,9 +128,11 @@
         },
         "precio": 106,
         "stock": 3,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2052/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-204/400/400"
   },
   {
     "id": 205,
@@ -139,7 +148,8 @@
       "elite",
       "periféricos"
     ],
-    "precio_oferta": 75.65
+    "precio_oferta": 75.65,
+    "imagen": "https://picsum.photos/seed/prod-205/400/400"
   },
   {
     "id": 206,
@@ -155,7 +165,8 @@
       "elite",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-206/400/400"
   },
   {
     "id": 207,
@@ -171,7 +182,8 @@
       "elite",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-207/400/400"
   },
   {
     "id": 208,
@@ -198,7 +210,8 @@
         },
         "precio": 61,
         "stock": 14,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2091/400/400"
       },
       {
         "id": 2092,
@@ -208,9 +221,11 @@
         },
         "precio": 71,
         "stock": 9,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2092/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-208/400/400"
   },
   {
     "id": 209,
@@ -226,7 +241,8 @@
       "elite",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-209/400/400"
   },
   {
     "id": 210,
@@ -242,7 +258,8 @@
       "x2",
       "periféricos"
     ],
-    "precio_oferta": 57.8
+    "precio_oferta": 57.8,
+    "imagen": "https://picsum.photos/seed/prod-210/400/400"
   },
   {
     "id": 211,
@@ -258,7 +275,8 @@
       "x2",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-211/400/400"
   },
   {
     "id": 212,
@@ -285,7 +303,8 @@
         },
         "precio": 214,
         "stock": 9,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2131/400/400"
       },
       {
         "id": 2132,
@@ -295,9 +314,11 @@
         },
         "precio": 224,
         "stock": 6,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2132/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-212/400/400"
   },
   {
     "id": 213,
@@ -313,7 +334,8 @@
       "x2",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-213/400/400"
   },
   {
     "id": 214,
@@ -329,7 +351,8 @@
       "x2",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-214/400/400"
   },
   {
     "id": 215,
@@ -345,7 +368,8 @@
       "v3",
       "periféricos"
     ],
-    "precio_oferta": 43.35
+    "precio_oferta": 43.35,
+    "imagen": "https://picsum.photos/seed/prod-215/400/400"
   },
   {
     "id": 216,
@@ -372,7 +396,8 @@
         },
         "precio": 98,
         "stock": 3,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2171/400/400"
       },
       {
         "id": 2172,
@@ -382,9 +407,11 @@
         },
         "precio": 108,
         "stock": 2,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2172/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-216/400/400"
   },
   {
     "id": 217,
@@ -400,7 +427,8 @@
       "v3",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-217/400/400"
   },
   {
     "id": 218,
@@ -416,7 +444,8 @@
       "v3",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-218/400/400"
   },
   {
     "id": 219,
@@ -432,7 +461,8 @@
       "v3",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-219/400/400"
   },
   {
     "id": 220,
@@ -459,7 +489,8 @@
         },
         "precio": 99,
         "stock": 1,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2211/400/400"
       },
       {
         "id": 2212,
@@ -469,9 +500,11 @@
         },
         "precio": 109,
         "stock": 0,
-        "disponible": false
+        "disponible": false,
+        "imagen": "https://picsum.photos/seed/var-2212/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-220/400/400"
   },
   {
     "id": 221,
@@ -487,7 +520,8 @@
       "ultra",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-221/400/400"
   },
   {
     "id": 222,
@@ -503,7 +537,8 @@
       "ultra",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-222/400/400"
   },
   {
     "id": 223,
@@ -519,7 +554,8 @@
       "ultra",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-223/400/400"
   },
   {
     "id": 224,
@@ -546,7 +582,8 @@
         },
         "precio": 87,
         "stock": 7,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2251/400/400"
       },
       {
         "id": 2252,
@@ -556,9 +593,11 @@
         },
         "precio": 97,
         "stock": 4,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2252/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-224/400/400"
   },
   {
     "id": 225,
@@ -574,7 +613,8 @@
       "mini",
       "periféricos"
     ],
-    "precio_oferta": 70.55
+    "precio_oferta": 70.55,
+    "imagen": "https://picsum.photos/seed/prod-225/400/400"
   },
   {
     "id": 226,
@@ -590,7 +630,8 @@
       "mini",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-226/400/400"
   },
   {
     "id": 227,
@@ -606,7 +647,8 @@
       "mini",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-227/400/400"
   },
   {
     "id": 228,
@@ -633,7 +675,8 @@
         },
         "precio": 61,
         "stock": 4,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2291/400/400"
       },
       {
         "id": 2292,
@@ -643,9 +686,11 @@
         },
         "precio": 71,
         "stock": 3,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2292/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-228/400/400"
   },
   {
     "id": 229,
@@ -661,7 +706,8 @@
       "mini",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-229/400/400"
   },
   {
     "id": 230,
@@ -677,7 +723,8 @@
       "max",
       "periféricos"
     ],
-    "precio_oferta": 53.55
+    "precio_oferta": 53.55,
+    "imagen": "https://picsum.photos/seed/prod-230/400/400"
   },
   {
     "id": 231,
@@ -693,7 +740,8 @@
       "max",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-231/400/400"
   },
   {
     "id": 232,
@@ -720,7 +768,8 @@
         },
         "precio": 203,
         "stock": 13,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2331/400/400"
       },
       {
         "id": 2332,
@@ -730,9 +779,11 @@
         },
         "precio": 213,
         "stock": 8,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2332/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-232/400/400"
   },
   {
     "id": 233,
@@ -748,7 +799,8 @@
       "max",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-233/400/400"
   },
   {
     "id": 234,
@@ -764,7 +816,8 @@
       "max",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-234/400/400"
   },
   {
     "id": 235,
@@ -780,7 +833,8 @@
       "rgb",
       "periféricos"
     ],
-    "precio_oferta": 44.2
+    "precio_oferta": 44.2,
+    "imagen": "https://picsum.photos/seed/prod-235/400/400"
   },
   {
     "id": 236,
@@ -807,7 +861,8 @@
         },
         "precio": 86,
         "stock": 14,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2371/400/400"
       },
       {
         "id": 2372,
@@ -817,9 +872,11 @@
         },
         "precio": 96,
         "stock": 9,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2372/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-236/400/400"
   },
   {
     "id": 237,
@@ -835,7 +892,8 @@
       "rgb",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-237/400/400"
   },
   {
     "id": 238,
@@ -851,7 +909,8 @@
       "rgb",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-238/400/400"
   },
   {
     "id": 239,
@@ -867,7 +926,8 @@
       "rgb",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-239/400/400"
   },
   {
     "id": 240,
@@ -894,7 +954,8 @@
         },
         "precio": 95,
         "stock": 8,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2411/400/400"
       },
       {
         "id": 2412,
@@ -904,9 +965,11 @@
         },
         "precio": 105,
         "stock": 5,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2412/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-240/400/400"
   },
   {
     "id": 241,
@@ -922,7 +985,8 @@
       "wireless",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-241/400/400"
   },
   {
     "id": 242,
@@ -938,7 +1002,8 @@
       "wireless",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-242/400/400"
   },
   {
     "id": 243,
@@ -954,7 +1019,8 @@
       "wireless",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-243/400/400"
   },
   {
     "id": 244,
@@ -981,7 +1047,8 @@
         },
         "precio": 60,
         "stock": 3,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2451/400/400"
       },
       {
         "id": 2452,
@@ -991,9 +1058,11 @@
         },
         "precio": 70,
         "stock": 2,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2452/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-244/400/400"
   },
   {
     "id": 245,
@@ -1009,7 +1078,8 @@
       "swift",
       "periféricos"
     ],
-    "precio_oferta": 68
+    "precio_oferta": 68,
+    "imagen": "https://picsum.photos/seed/prod-245/400/400"
   },
   {
     "id": 246,
@@ -1025,7 +1095,8 @@
       "swift",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-246/400/400"
   },
   {
     "id": 247,
@@ -1041,7 +1112,8 @@
       "swift",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-247/400/400"
   },
   {
     "id": 248,
@@ -1068,7 +1140,8 @@
         },
         "precio": 122,
         "stock": 1,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2491/400/400"
       },
       {
         "id": 2492,
@@ -1078,9 +1151,11 @@
         },
         "precio": 132,
         "stock": 1,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2492/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-248/400/400"
   },
   {
     "id": 249,
@@ -1096,7 +1171,8 @@
       "swift",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-249/400/400"
   },
   {
     "id": 250,
@@ -1112,7 +1188,8 @@
       "pro",
       "periféricos"
     ],
-    "precio_oferta": 45.9
+    "precio_oferta": 45.9,
+    "imagen": "https://picsum.photos/seed/prod-250/400/400"
   },
   {
     "id": 251,
@@ -1128,7 +1205,8 @@
       "pro",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-251/400/400"
   },
   {
     "id": 252,
@@ -1155,7 +1233,8 @@
         },
         "precio": 194,
         "stock": 10,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2531/400/400"
       },
       {
         "id": 2532,
@@ -1165,9 +1244,11 @@
         },
         "precio": 204,
         "stock": 7,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2532/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-252/400/400"
   },
   {
     "id": 253,
@@ -1183,7 +1264,8 @@
       "pro",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-253/400/400"
   },
   {
     "id": 254,
@@ -1199,7 +1281,8 @@
       "pro",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-254/400/400"
   },
   {
     "id": 255,
@@ -1215,7 +1298,8 @@
       "elite",
       "periféricos"
     ],
-    "precio_oferta": 85
+    "precio_oferta": 85,
+    "imagen": "https://picsum.photos/seed/prod-255/400/400"
   },
   {
     "id": 256,
@@ -1242,7 +1326,8 @@
         },
         "precio": 70,
         "stock": 5,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2571/400/400"
       },
       {
         "id": 2572,
@@ -1252,9 +1337,11 @@
         },
         "precio": 80,
         "stock": 3,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2572/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-256/400/400"
   },
   {
     "id": 257,
@@ -1270,7 +1357,8 @@
       "elite",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-257/400/400"
   },
   {
     "id": 258,
@@ -1286,7 +1374,8 @@
       "elite",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-258/400/400"
   },
   {
     "id": 259,
@@ -1302,7 +1391,8 @@
       "elite",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-259/400/400"
   },
   {
     "id": 260,
@@ -1329,7 +1419,8 @@
         },
         "precio": 76,
         "stock": 11,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2611/400/400"
       },
       {
         "id": 2612,
@@ -1339,9 +1430,11 @@
         },
         "precio": 86,
         "stock": 7,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2612/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-260/400/400"
   },
   {
     "id": 261,
@@ -1357,7 +1450,8 @@
       "x2",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-261/400/400"
   },
   {
     "id": 262,
@@ -1373,7 +1467,8 @@
       "x2",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-262/400/400"
   },
   {
     "id": 263,
@@ -1389,7 +1484,8 @@
       "x2",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-263/400/400"
   },
   {
     "id": 264,
@@ -1416,7 +1512,8 @@
         },
         "precio": 67,
         "stock": 9,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2651/400/400"
       },
       {
         "id": 2652,
@@ -1426,9 +1523,11 @@
         },
         "precio": 77,
         "stock": 6,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2652/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-264/400/400"
   },
   {
     "id": 265,
@@ -1444,7 +1543,8 @@
       "v3",
       "periféricos"
     ],
-    "precio_oferta": 55.25
+    "precio_oferta": 55.25,
+    "imagen": "https://picsum.photos/seed/prod-265/400/400"
   },
   {
     "id": 266,
@@ -1460,7 +1560,8 @@
       "v3",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-266/400/400"
   },
   {
     "id": 267,
@@ -1476,7 +1577,8 @@
       "v3",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-267/400/400"
   },
   {
     "id": 268,
@@ -1503,7 +1605,8 @@
         },
         "precio": 106,
         "stock": 4,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2691/400/400"
       },
       {
         "id": 2692,
@@ -1513,9 +1616,11 @@
         },
         "precio": 116,
         "stock": 2,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2692/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-268/400/400"
   },
   {
     "id": 269,
@@ -1531,7 +1636,8 @@
       "v3",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-269/400/400"
   },
   {
     "id": 270,
@@ -1547,7 +1653,8 @@
       "ultra",
       "periféricos"
     ],
-    "precio_oferta": 45.05
+    "precio_oferta": 45.05,
+    "imagen": "https://picsum.photos/seed/prod-270/400/400"
   },
   {
     "id": 271,
@@ -1563,7 +1670,8 @@
       "ultra",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-271/400/400"
   },
   {
     "id": 272,
@@ -1590,7 +1698,8 @@
         },
         "precio": 187,
         "stock": 2,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2731/400/400"
       },
       {
         "id": 2732,
@@ -1600,9 +1709,11 @@
         },
         "precio": 197,
         "stock": 1,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2732/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-272/400/400"
   },
   {
     "id": 273,
@@ -1618,7 +1729,8 @@
       "ultra",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-273/400/400"
   },
   {
     "id": 274,
@@ -1634,7 +1746,8 @@
       "ultra",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-274/400/400"
   },
   {
     "id": 275,
@@ -1650,7 +1763,8 @@
       "mini",
       "periféricos"
     ],
-    "precio_oferta": 74.8
+    "precio_oferta": 74.8,
+    "imagen": "https://picsum.photos/seed/prod-275/400/400"
   },
   {
     "id": 276,
@@ -1677,7 +1791,8 @@
         },
         "precio": 133,
         "stock": 7,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2771/400/400"
       },
       {
         "id": 2772,
@@ -1687,9 +1802,11 @@
         },
         "precio": 143,
         "stock": 4,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2772/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-276/400/400"
   },
   {
     "id": 277,
@@ -1705,7 +1822,8 @@
       "mini",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-277/400/400"
   },
   {
     "id": 278,
@@ -1721,7 +1839,8 @@
       "mini",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-278/400/400"
   },
   {
     "id": 279,
@@ -1737,7 +1856,8 @@
       "mini",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-279/400/400"
   },
   {
     "id": 280,
@@ -1764,7 +1884,8 @@
         },
         "precio": 74,
         "stock": 0,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2811/400/400"
       },
       {
         "id": 2812,
@@ -1774,9 +1895,11 @@
         },
         "precio": 84,
         "stock": 0,
-        "disponible": false
+        "disponible": false,
+        "imagen": "https://picsum.photos/seed/var-2812/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-280/400/400"
   },
   {
     "id": 281,
@@ -1792,7 +1915,8 @@
       "max",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-281/400/400"
   },
   {
     "id": 282,
@@ -1808,7 +1932,8 @@
       "max",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-282/400/400"
   },
   {
     "id": 283,
@@ -1824,7 +1949,8 @@
       "max",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-283/400/400"
   },
   {
     "id": 284,
@@ -1851,7 +1977,8 @@
         },
         "precio": 52,
         "stock": 4,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2851/400/400"
       },
       {
         "id": 2852,
@@ -1861,9 +1988,11 @@
         },
         "precio": 62,
         "stock": 2,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2852/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-284/400/400"
   },
   {
     "id": 285,
@@ -1879,7 +2008,8 @@
       "rgb",
       "periféricos"
     ],
-    "precio_oferta": 48.45
+    "precio_oferta": 48.45,
+    "imagen": "https://picsum.photos/seed/prod-285/400/400"
   },
   {
     "id": 286,
@@ -1895,7 +2025,8 @@
       "rgb",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-286/400/400"
   },
   {
     "id": 287,
@@ -1911,7 +2042,8 @@
       "rgb",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-287/400/400"
   },
   {
     "id": 288,
@@ -1938,7 +2070,8 @@
         },
         "precio": 96,
         "stock": 2,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2891/400/400"
       },
       {
         "id": 2892,
@@ -1948,9 +2081,11 @@
         },
         "precio": 106,
         "stock": 1,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2892/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-288/400/400"
   },
   {
     "id": 289,
@@ -1966,7 +2101,8 @@
       "rgb",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-289/400/400"
   },
   {
     "id": 290,
@@ -1982,7 +2118,8 @@
       "wireless",
       "periféricos"
     ],
-    "precio_oferta": 82.45
+    "precio_oferta": 82.45,
+    "imagen": "https://picsum.photos/seed/prod-290/400/400"
   },
   {
     "id": 291,
@@ -1998,7 +2135,8 @@
       "wireless",
       "periféricos"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-291/400/400"
   },
   {
     "id": 292,
@@ -2025,7 +2163,8 @@
         },
         "precio": 166,
         "stock": 0,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2931/400/400"
       },
       {
         "id": 2932,
@@ -2035,9 +2174,11 @@
         },
         "precio": 176,
         "stock": 0,
-        "disponible": false
+        "disponible": false,
+        "imagen": "https://picsum.photos/seed/var-2932/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-292/400/400"
   },
   {
     "id": 293,
@@ -2053,7 +2194,8 @@
       "wireless",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-293/400/400"
   },
   {
     "id": 294,
@@ -2069,7 +2211,8 @@
       "wireless",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-294/400/400"
   },
   {
     "id": 295,
@@ -2085,7 +2228,8 @@
       "swift",
       "periféricos"
     ],
-    "precio_oferta": 72.25
+    "precio_oferta": 72.25,
+    "imagen": "https://picsum.photos/seed/prod-295/400/400"
   },
   {
     "id": 296,
@@ -2112,7 +2256,8 @@
         },
         "precio": 117,
         "stock": 10,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2971/400/400"
       },
       {
         "id": 2972,
@@ -2122,9 +2267,11 @@
         },
         "precio": 127,
         "stock": 6,
-        "disponible": true
+        "disponible": true,
+        "imagen": "https://picsum.photos/seed/var-2972/400/400"
       }
-    ]
+    ],
+    "imagen": "https://picsum.photos/seed/prod-296/400/400"
   },
   {
     "id": 297,
@@ -2140,7 +2287,8 @@
       "swift",
       "monitores"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-297/400/400"
   },
   {
     "id": 298,
@@ -2156,7 +2304,8 @@
       "swift",
       "audio"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-298/400/400"
   },
   {
     "id": 299,
@@ -2172,6 +2321,7 @@
       "swift",
       "almacenamiento"
     ],
-    "precio_oferta": null
+    "precio_oferta": null,
+    "imagen": "https://picsum.photos/seed/prod-299/400/400"
   }
 ]
